@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+      const name = "Alice";
+      let age = 25;
+      let height = 5.9;
+      const isStudent = true;
+      let nothingHere = null;
+      let notDefined;
+      console.log(typeof(name));
+      console.log(typeof(age));
+      console.log(typeof(height));
+      console.log(typeof(isStudent));
+      console.log(typeof(nothingHere));
+      console.log(typeof(notDefined));
+      
+     let x = 9.65;
+     console.log(parseInt(x));
+    
+     for(let i=1 ; i<=20; i++) {
+        if(i % 2 == 0) {
+            console.log(i);
+        }
+     }
+
+     for(let i=1; i<=20; i++) {
+        if(i % 2 != 0) {
+            console.log(i);
+        }
+     }
+
+     const fruits = ["apple", "banana", "Cherry","mango", "orange"];
+        console.log(fruits[0]);
+        console.log(fruits[4]);
+        
+       fruits.push("grape"); 
+       delete fruits[1];
+       console.log(fruits);
+
+       let average = 0;
+       const scores = [57, 89, 45, 78, 90];
+       for(let i=0; i<scores.length; i++) {
+           average += scores[i];
+       }
+       average = average / scores.length;
+       console.log(average);
+       if(average >= 90) {
+        console.log("Grade A");
+       } else if(average >= 80) {
+        console.log("Grade B");
+       } else if(average >= 70) {
+        console.log("Grade C");
+       } else if(average >= 60) {
+        console.log("Grade D");
+       } else {
+        console.log("Grade F");
+       }
+
+
+    const animals = {
+        name : "Soo",
+        species : "Dog",
+        age : 5,    
+        color : "Red",
+    };
+    console.log(`${animals.name} is a ${animals.age} year old ${animals.species} with ${animals.color} color.`);
+
+    delete animals
+    </script>
+</body>
+</html>
